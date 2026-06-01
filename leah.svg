@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="14.746386mm"
+   height="1.7766358mm"
+   viewBox="0 0 14.746386 1.7766358"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="leah.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm" />
+  <defs
+     id="defs1">
+    <rect
+       x="325.89282"
+       y="468.60403"
+       width="319.50275"
+       height="185.3116"
+       id="rect1" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-114.6792,-140.06141)">
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,28.194039,15.740841)"
+       id="text1"
+       style="font-size:8px;line-height:normal;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic, Normal';text-decoration-color:#000000;white-space:pre;shape-inside:url(#rect1);fill:#ffffff;stroke-width:0.204094"><tspan
+         x="325.89258"
+         y="476.47852"
+         id="tspan2">⋆.˚✮Leah✮˚.⋆</tspan></text>
+  </g>
+</svg>

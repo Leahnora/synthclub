@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Synthclub</title>
+
+  <link rel="stylesheet" href="styles.css"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="sclbfavicon.svg">
+</head>
+
+<body>
+
+<!-- ================= LANDING ================= -->
+<div id="landing">
+
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="visualizer.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="center"></div>
+
+  <button id="enter-btn">ENTER</button>
+
+  <div class="socials">
+    <a href="https://www.instagram.com/synthclub" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.tiktok.com/@synthclub" target="_blank"><i class="fab fa-tiktok"></i></a>
+    <a href="https://www.youtube.com/c/SynthClub" target="_blank"><i class="fab fa-youtube"></i></a>
+    <a href="https://soundcloud.com/synthclub" target="_blank"><i class="fab fa-soundcloud"></i></a>
+  </div>
+
+</div>
+
+<!-- ================= HOMEPAGE ================= -->
+<div id="homepage">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Synthclub</div>
+
+    <div class="nav-links">
+      <a href="music.html">Music</a>
+      <a href="artists.html">Artists</a>
+      <a href="videos.html">Videos</a>
+      <a href="live.html">Live</a>
+      <a href="shop.html">Shop</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <video autoplay muted loop playsinline>
+      <source src="homepage/hpvisualizer.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- CONTENT -->
+
+  <!-- FEATURED -->
+<section class="section">
+  <h2>Featured</h2>
+
+  <div class="grid-3">
+    <div class="card">
+      <img src="homepage/featured-artist.jpg">
+      <p>Featured Artist</p>
+    </div>
+
+    <div class="card">
+      <img src="homepage/featured-track.jpg">
+      <p>Featured Track</p>
+    </div>
+
+    <div class="card">
+      <img src="homepage/featured-video.jpg">
+      <p>Featured Video</p>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="section stories">
+
+  <h2>Stories</h2>
+
+  <div class="stories-row">
+
+    <div class="story-card reveal">
+      <p class="story-title">Behind the Sound</p>
+      <p class="story-text">
+        Every Synthclub track begins in silence — late nights, soft loops, and unfinished ideas that slowly become something alive.
+      </p>
+    </div>
+
+    <div class="story-card reveal">
+      <p class="story-title">The Visual Identity</p>
+      <p class="story-text">
+        The neon visuals aren’t decoration — they’re part of the emotion. Each frame is designed to feel like sound you can see.
+      </p>
+    </div>
+
+    <div class="story-card reveal">
+      <p class="story-title">Artist Spotlight Culture</p>
+      <p class="story-text">
+        We don’t just feature artists. We highlight moments in their journey — the transitions, not just the finished product.
+      </p>
+    </div>
+
+    <div class="story-card reveal">
+      <p class="story-title">Live Energy</p>
+      <p class="story-text">
+        Every live show is designed as a shared atmosphere — where sound, crowd, and light all move as one experience.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TRACKS -->
+<section class="section">
+  <h2>Latest Tracks</h2>
+
+ 
+<div class="grid-3">
+
+  <div class="card reveal">
+    <img src="homepage/track1.jpg">
+  </div>
+
+  <div class="card reveal">
+    <img src="homepage/track2.jpg">
+  </div>
+
+  <div class="card reveal">
+    <img src="homepage/track3.jpg">
+  </div>
+
+</div>
+
+</section>
+
+
+<!-- SPOTLIGHT -->
+<section class="section spotlight">
+  <img src="homepage/spotlight-artist.jpg">
+  <div>
+    <h2>Artist Spotlight</h2>
+    <p>Discover rising talent shaping the future of sound.</p>
+  </div>
+</section>
+
+
+<!-- LIVE -->
+<section class="section live">
+  <img src="homepage/live.jpg">
+  <div>
+    <h2>Live Events</h2>
+    <p>Experience SynthClub live.</p>
+  </div>
+</section>
+
+
+<!-- SHOP -->
+<section class="section">
+  <h2>Shop</h2>
+
+  <div class="grid-2">
+    <div class="card">
+      <img src="homepage/product1.jpg">
+    </div>
+
+    <div class="card">
+      <img src="homepage/product2.jpg">
+    </div>
+  </div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+<footer class="site-footer">
+
+  <div class="footer-socials">
+    <a href="#" target="_blank">Instagram</a>
+    <a href="#" target="_blank">TikTok</a>
+    <a href="#" target="_blank">YouTube</a>
+    <a href="#" target="_blank">SoundCloud</a>
+  </div>
+
+  <div class="footer-bottom">
+
+    <span>With love ©</span>
+
+    <a href="#" class="footer-heart">
+      <img src="leah.svg" alt="leah">
+    </a>
+
+  </div>
+
+</footer>
+</body>
+</html>
